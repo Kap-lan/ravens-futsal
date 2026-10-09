@@ -1,0 +1,4 @@
+node_modules/
+futsal.db
+futsal.db-*
+.env

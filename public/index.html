@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ravens Futsal</title>
+  <link rel="icon" href="logo-ravens.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <span class="brand"><img src="logo-ravens.svg" class="brand-logo" alt="">Ravens <span>Futsal</span></span>
+  </header>
+  <div class="ribbon"></div>
+
+  <section class="hero">
+    <svg viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke="#fff" stroke-width="3">
+        <rect x="20" y="20" width="760" height="260"/>
+        <line x1="400" y1="20" x2="400" y2="280"/>
+        <circle cx="400" cy="150" r="55"/>
+        <rect x="20" y="85" width="90" height="130"/>
+        <rect x="690" y="85" width="90" height="130"/>
+        <path d="M110 120 A35 35 0 0 1 110 180"/>
+        <path d="M690 120 A35 35 0 0 0 690 180"/>
+      </g>
+      <circle cx="400" cy="150" r="5" fill="#fff"/>
+    </svg>
+    <div class="hero-text">
+      <p class="kicker">Match day starts here</p>
+      <h2>See what's free.<br>Book in a minute.</h2>
+      <p>No calls. No waiting for a manager to reply. Live availability for every pitch.</p>
+      <div class="scoreboard">
+        <div><b>3</b><span>Pitches</span></div>
+        <div><b>7-9</b><span>Open daily</span></div>
+        <div><b>K300</b><span>From / hour</span></div>
+      </div>
+    </div>
+    <span class="hero-ball">&#9917;</span>
+  </section>
+
+  <div class="ticker">
+    <div>
+      <span>&#9917; Live availability</span><span>&#9917; No phone calls</span><span>&#9917; Pay by mobile money</span><span>&#9917; Book up to 7 days ahead</span>
+      <span>&#9917; Live availability</span><span>&#9917; No phone calls</span><span>&#9917; Pay by mobile money</span><span>&#9917; Book up to 7 days ahead</span>
+    </div>
+  </div>
+
+  <nav>
+    <button class="tab active" data-view="book">&#9917; Book a pitch</button>
+    <button class="tab" data-view="manage">&#127903; My booking</button>
+  </nav>
+
+  <section id="view-book">
+    <label for="datePicker" class="datelabel">Match day</label>
+    <input type="date" id="datePicker">
+
+    <h2 class="sec">Pick your pitch</h2>
+    <div class="legend">
+      <span class="key free">Free</span>
+      <span class="key selected">Yours</span>
+      <span class="key held">Held</span>
+      <span class="key booked">Booked</span>
+      <span class="key blocked">Closed</span>
+    </div>
+
+    <div class="scroll" id="grid"></div>
+    <div id="summary"></div>
+
+    <div id="bookingForm" class="form-box" hidden>
+      <h2>Team sheet</h2>
+      <label>Name <input type="text" id="custName" placeholder="e.g. Chanda Mwape"></label>
+      <label>Phone number <input type="tel" id="custPhone" placeholder="0971234567"></label>
+      <h3>Kit hire</h3>
+      <label>Soccer ball (K10) <input type="number" id="ballQty" min="0" max="5" value="0"></label>
+      <label>Bibs (K5 each) <input type="number" id="bibsQty" min="0" max="30" value="0"></label>
+      <h3>Payment</h3>
+      <label class="radio"><input type="radio" name="payMethod" value="mobile_money" checked> Pay now with mobile money (instant confirmation)</label>
+      <label class="radio" id="cashOption"><input type="radio" name="payMethod" value="cash"> Pay cash at the venue (same day, at least 30 minutes before kickoff)</label>
+      <div id="formTotal"></div>
+      <button id="bookBtn">Continue</button>
+      <p id="formMessage"></p>
+    </div>
+
+    <div id="paymentBox" class="form-box" hidden>
+      <h2>Complete payment</h2>
+      <p id="payInfo"></p>
+      <p class="countdown">Slot held for <span id="countdown">5:00</span></p>
+      <p class="demo-note">Demo controls (stand-in for the customer's phone):</p>
+      <button id="approveBtn">Customer approved</button>
+      <button id="declineBtn">Payment failed</button>
+      <button id="cancelPayBtn">Cancel</button>
+    </div>
+
+    <div id="confirmation" class="form-box" hidden></div>
+    <p id="notice"></p>
+  </section>
+
+  <section id="view-manage" hidden>
+    <div class="form-box">
+      <h2>Find your booking</h2>
+      <label>Booking code <input type="text" id="findCode" placeholder="e.g. K7M2QX"></label>
+      <label>Phone number used <input type="tel" id="findPhone" placeholder="0971234567"></label>
+      <button id="findBtn">Find</button>
+    </div>
+    <div id="foundBox"></div>
+  </section>
+  <section class="gallery">
+    <h2 class="sec">The venue</h2>
+    <div class="gallery-grid">
+      <figure><img src="images/pitch-night.jpg" alt="Floodlit pitch at dusk" loading="lazy"><figcaption>Floodlit evenings</figcaption></figure>
+      <figure><img src="images/turf.jpg" alt="Carpet turf and touchline" loading="lazy"><figcaption>Futsal carpet</figcaption></figure>
+      <figure><img src="images/fence-lights.jpg" alt="Goal and floodlights at night" loading="lazy"><figcaption>Play after dark</figcaption></figure>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <img src="logo.png" alt="Copperbelt Energy">
+    <p>Ravens Futsal is a Copperbelt Energy property.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

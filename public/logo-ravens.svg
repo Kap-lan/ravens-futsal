@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 104">
+  <!-- shield -->
+  <path d="M50 3 L91 15 V51 C91 76 73 92 50 101 C27 92 9 76 9 51 V15 Z" fill="#1c1c1c" stroke="#b8853f" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M50 10 L84 20 V51 C84 72 69 86 50 94 C31 86 16 72 16 51 V20 Z" fill="none" stroke="#e8332a" stroke-width="1.5"/>
+
+  <!-- raven head -->
+  <path d="M62 32 L82 42 L64 47 C61 54 59 62 57 70 L41 80 L28 78 C25 62 28 46 38 34 C44 28 54 26 62 32 Z" fill="#b8853f"/>
+  <path d="M38 50 C42 56 44 64 43 72 M46 46 C50 54 51 62 50 70" fill="none" stroke="#8f6529" stroke-width="2" stroke-linecap="round"/>
+  <path d="M82 42 L64 47 L62 43 Z" fill="#8f6529"/>
+  <circle cx="56" cy="38" r="3.4" fill="#1c1c1c"/>
+  <circle cx="57" cy="37" r="1.1" fill="#fff"/>
+
+  <!-- futsal ball -->
+  <circle cx="69" cy="76" r="13" fill="#fff" stroke="#1c1c1c" stroke-width="2"/>
+  <polygon points="69,71 73.8,74.5 71.9,80.1 66.1,80.1 64.2,74.5" fill="#1c1c1c"/>
+  <path d="M69 71 V64 M73.8 74.5 L80 72 M71.9 80.1 L76 85 M66.1 80.1 L62 85 M64.2 74.5 L58 72" stroke="#1c1c1c" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

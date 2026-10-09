@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Ravens Futsal - Manager</title>
+    <link rel="icon" href="logo-ravens.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <span class="brand"><img src="logo-ravens.svg" class="brand-logo" alt="">Ravens <span>Futsal</span></span>
+    <small>Manager</small>
+  </header>
+  <div class="ribbon"></div>
+
+  <!-- ===== LOGIN ===== -->
+  <div id="mgrLogin" class="login-wrap">
+    <div class="login-card">
+      <div class="lock">&#128274;</div>
+      <h2>Manager sign in</h2>
+      <p class="muted">Staff only. Bookings and payments are private.</p>
+      <label>Username <input type="text" id="mgrUser" autocomplete="username"></label>
+      <label>Password <input type="password" id="mgrPass" autocomplete="current-password"></label>
+      <button id="loginBtn">Sign in</button>
+      <p id="loginMsg" class="error"></p>
+      <a class="back" href="/">&larr; Back to booking site</a>
+    </div>
+  </div>
+
+  <!-- ===== DASHBOARD ===== -->
+  <div id="mgrPanel" hidden>
+    <div class="dash-top">
+      <p>Signed in as <strong id="mgrWho"></strong></p>
+      <button id="logoutBtn" class="ghost">Log out</button>
+    </div>
+
+    <div class="datebar">
+      <button id="prevDay" class="ghost" aria-label="Previous day">&lsaquo;</button>
+      <input type="date" id="mgrDate">
+      <button id="nextDay" class="ghost" aria-label="Next day">&rsaquo;</button>
+      <button id="todayBtn" class="ghost">Today</button>
+    </div>
+    <p id="mgrError" class="error"></p>
+
+    <div class="stats" id="mgrStats"></div>
+
+    <h2 class="sec">Bookings</h2>
+    <div id="mgrList" class="bk-list"></div>
+
+    <details class="walkin">
+      <summary>+ Add walk-in / block a pitch</summary>
+      <div class="form-box wide">
+        <label>Pitch <select id="wiPitch"></select></label>
+        <label>From <select id="wiStart"></select></label>
+        <label>To <select id="wiEnd"></select></label>
+        <label>Name (or reason if blocking) <input type="text" id="wiName"></label>
+        <label>Phone (optional) <input type="tel" id="wiPhone"></label>
+        <label>Type
+          <select id="wiType">
+            <option value="cash">Walk-in, paid cash</option>
+            <option value="mobile_money">Walk-in, paid mobile money</option>
+            <option value="block">Block pitch (maintenance / event)</option>
+          </select>
+        </label>
+        <label>Soccer balls <input type="number" id="wiBall" min="0" max="5" value="0"></label>
+        <label>Bibs <input type="number" id="wiBibs" min="0" max="30" value="0"></label>
+        <button id="wiAdd">Add</button>
+        <p id="wiMsg"></p>
+      </div>
+    </details>
+
+    <h2 class="sec">Day view</h2>
+    <div class="scroll" id="mgrGrid"></div>
+
+    <h2 class="sec">Daily summary</h2>
+    <div class="scroll" id="mgrSummary"></div>
+  </div>
+
+  <script src="manager.js"></script>
+</body>
+</html>
